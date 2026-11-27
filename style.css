@@ -1,0 +1,113 @@
+
+body {
+    background: linear-gradient(to right, #e3f2fd, #ede7f6);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.quiz-box {
+    background-color: white;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(100, 100, 150, 0.15);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.quiz-box h2 {
+    color: #8170bd;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.quiz-box p {
+    font-size: 18px;
+}
+
+#quizApp {
+    margin-top: 20px;
+}
+
+#quizApp h5 {
+    font-size: 20px;
+    color: #8170bd;
+}
+
+#quizApp p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.option-box {
+    display: block;
+    background-color: #f5f7ff;
+    border: 1px solid #e0e4f5;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.option-box:hover {
+    background-color: #ede7f6;
+}
+
+.option-box input {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #8170bd;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #6d5aa8;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        margin: 15px auto;
+    }
+
+    .quiz-box {
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .quiz-box h2 {
+        font-size: 28px;
+    }
+
+    #quizApp p {
+        font-size: 17px;
+    }
+
+    .option-box {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}
